@@ -1,0 +1,5 @@
+/vendor
+/.env
+/frontend/node_modules
+/frontend/dist
+/storage/*.log
